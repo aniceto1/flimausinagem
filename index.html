@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F.Lima Usinagem — Precisão em cada serviço.</title>
+  <meta name="description" content="F.Lima Usinagem: serviços de usinagem, tornearia e solda em São Paulo. Mais de 13 anos de experiência em ferragens, ferramentas e soluções industriais." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="public/logo.png" alt="F.Lima Usinagem" class="nav__logo-img" />
+      </a>
+      <ul class="nav__links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button class="nav__cta" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">
+        Solicitar Orçamento
+      </button>
+      <button class="nav__mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <p class="hero__tag" data-animate="fade-up" data-delay="50">Desde 2012 — São Paulo, SP</p>
+      <h1 class="hero__title" data-animate="fade-up" data-delay="100">
+        Precisão<br />em cada<br /><span class="hero__title--accent">serviço.</span>
+      </h1>
+      <p class="hero__sub" data-animate="fade-up" data-delay="200">
+        Usinagem, tornearia e solda com excelência industrial.<br />
+        Mais de 13 anos transformando metal em soluções.
+      </p>
+      <div class="hero__actions" data-animate="fade-up" data-delay="300">
+        <a href="#contato" class="btn btn--primary">Fale Conosco</a>
+        <a href="#servicos" class="btn btn--ghost">Nossos Serviços</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" data-animate="fade-up" data-delay="500">
+      <div class="hero__scroll-line"></div>
+      <span>Role para descobrir</span>
+    </div>
+  </header>
+
+  <!-- STATS BAR -->
+  <section class="stats" data-animate="fade-up">
+    <div class="stats__inner">
+      <div class="stats__item">
+        <span class="stats__number" data-count="13">0</span><span class="stats__suffix">+</span>
+        <span class="stats__label">Anos de experiência</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item">
+        <span class="stats__number" data-count="5000">0</span><span class="stats__suffix">+</span>
+        <span class="stats__label">Peças produzidas</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item">
+        <span class="stats__number" data-count="100">0</span><span class="stats__suffix">%</span>
+        <span class="stats__label">Compromisso com qualidade</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section class="clientes" data-animate="fade-up">
+    <div class="clientes__inner">
+      <span class="clientes__label">Quem confia na gente</span>
+      <h2 class="clientes__title">Nossos <span class="text-accent">Clientes</span></h2>
+    </div>
+    <div class="clientes__track-wrapper">
+      <div class="clientes__track">
+        <div class="clientes__item"><img src="public/mercedez.png" alt="Mercedes-Benz" /></div>
+        <div class="clientes__item"><img src="public/scania.png" alt="Scania" /></div>
+        <div class="clientes__item"><img src="public/volkswagen.png" alt="Volkswagen" /></div>
+        <div class="clientes__item"><img src="public/metro.png" alt="Metrô" /></div>
+        <div class="clientes__item"><img src="public/pilkington.png" alt="Pilkington" /></div>
+        <div class="clientes__item"><img src="public/chicago.jpeg" alt="Chicago" /></div>
+        <div class="clientes__item"><img src="public/jca.png" alt="JCA" /></div>
+        <div class="clientes__item"><img src="public/metalsider.jpg" alt="Metalsider" /></div>
+        <!-- Duplicado para loop infinito -->
+        <div class="clientes__item"><img src="public/mercedez.png" alt="Mercedes-Benz" /></div>
+        <div class="clientes__item"><img src="public/scania.png" alt="Scania" /></div>
+        <div class="clientes__item"><img src="public/volkswagen.png" alt="Volkswagen" /></div>
+        <div class="clientes__item"><img src="public/metro.png" alt="Metrô" /></div>
+        <div class="clientes__item"><img src="public/pilkington.png" alt="Pilkington" /></div>
+        <div class="clientes__item"><img src="public/chicago.jpeg" alt="Chicago" /></div>
+        <div class="clientes__item"><img src="public/jca.png" alt="JCA" /></div>
+        <div class="clientes__item"><img src="public/metalsider.jpg" alt="Metalsider" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="sobre__inner">
+      <div class="sobre__label" data-animate="fade-up">Quem Somos</div>
+      <div class="sobre__grid">
+        <div class="sobre__text" data-animate="fade-up" data-delay="100">
+          <h2>Uma história forjada<br />com <span class="text-accent">precisão</span></h2>
+          <p>
+            A <strong>F.Lima Usinagem</strong> nasceu em 2012 na zona norte de São Paulo, 
+            com o objetivo de entregar soluções de usinagem com a máxima qualidade e compromisso. 
+            Ao longo de mais de 13 anos, construímos uma reputação sólida no comércio atacadista de 
+            ferragens e ferramentas, além de serviços especializados de usinagem, tornearia e solda.
+          </p>
+          <p>
+            Nossa equipe é formada por profissionais experientes que dominam cada etapa do processo — 
+            do projeto à peça final — garantindo tolerâncias precisas e acabamentos impecáveis.
+          </p>
+        </div>
+        <div class="sobre__visual" data-animate="fade-up" data-delay="200">
+          <div class="sobre__card">
+            <div class="sobre__card-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="24" cy="24" r="20"/>
+                <path d="M24 4v40M4 24h40M10 10l28 28M38 10L10 38"/>
+              </svg>
+            </div>
+            <span class="sobre__card-title">CNPJ Ativo</span>
+            <span class="sobre__card-value">17.390.602/0001-03</span>
+          </div>
+          <div class="sobre__card">
+            <div class="sobre__card-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="8" y="8" width="32" height="32" rx="4"/>
+                <path d="M8 18h32M18 18v22"/>
+              </svg>
+            </div>
+            <span class="sobre__card-title">Fundação</span>
+            <span class="sobre__card-value">Outubro de 2012</span>
+          </div>
+          <div class="sobre__card">
+            <div class="sobre__card-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M24 4L4 18v26h16V30h8v14h16V18L24 4z"/>
+              </svg>
+            </div>
+            <span class="sobre__card-title">Sede</span>
+            <span class="sobre__card-value">São Paulo, SP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="servicos__inner">
+      <div class="servicos__header" data-animate="fade-up">
+        <span class="servicos__label">O que fazemos</span>
+        <h2>Nossos <span class="text-accent">Serviços</span></h2>
+      </div>
+      <div class="servicos__grid">
+        <article class="servico-card" data-animate="fade-up" data-delay="0">
+          <div class="servico-card__number">01</div>
+          <div class="servico-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="32" cy="32" r="28"/>
+              <circle cx="32" cy="32" r="12"/>
+              <circle cx="32" cy="32" r="3"/>
+              <path d="M32 4v12M32 48v12M4 32h12M48 32h12"/>
+            </svg>
+          </div>
+          <h3>Usinagem em Fresadora</h3>
+          <p>Peças de alta precisão em tornos e fresas CNC com tolerâncias rigorosas para atender às mais exigentes especificações técnicas.</p>
+          <div class="servico-card__line"></div>
+        </article>
+        <article class="servico-card" data-animate="fade-up" data-delay="100">
+          <div class="servico-card__number">02</div>
+          <div class="servico-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M32 8L8 20v24l24 12 24-12V20L32 8z"/>
+              <path d="M8 20l24 12 24-12M32 32v24"/>
+            </svg>
+          </div>
+          <h3>Tornearia</h3>
+          <p>Serviços completos de tornearia convencional e automatizada, produzindo peças cilíndricas, cônicas e com perfis complexos.</p>
+          <div class="servico-card__line"></div>
+        </article>
+        <article class="servico-card" data-animate="fade-up" data-delay="200">
+          <div class="servico-card__number">03</div>
+          <div class="servico-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 52V32l20-20 20 20v20"/>
+              <path d="M22 52V38h20v14"/>
+              <circle cx="32" cy="18" r="4"/>
+            </svg>
+          </div>
+          <h3>Solda Especializada</h3>
+          <p>Soldas TIG, MIG e eletrodo revestido em diversos materiais. Junções resistentes e acabamentos perfeitos para estruturas e peças técnicas.</p>
+          <div class="servico-card__line"></div>
+        </article>
+        <article class="servico-card" data-animate="fade-up" data-delay="300">
+          <div class="servico-card__number">04</div>
+          <div class="servico-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="10" y="24" width="44" height="24" rx="4"/>
+              <path d="M18 24V16a14 14 0 0128 0v8"/>
+              <circle cx="32" cy="36" r="4"/>
+              <path d="M32 40v4"/>
+            </svg>
+          </div>
+          <h3>Ferragens & Ferramentas</h3>
+          <p>Comércio atacadista de ferragens e ferramentas industriais de alta qualidade. Fornecimento direto para indústrias e distribuidores.</p>
+          <div class="servico-card__line"></div>
+        </article>
+        <article class="servico-card" data-animate="fade-up" data-delay="400">
+          <div class="servico-card__number">05</div>
+          <div class="servico-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="32" cy="32" r="22"/>
+              <circle cx="32" cy="32" r="10"/>
+              <path d="M32 10v8M32 46v8M10 32h8M46 32h8"/>
+              <path d="M17 17l6 6M41 41l6 6M17 47l6-6M41 23l6-6"/>
+              <circle cx="32" cy="32" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>Retarder (Motores Diesel)</h3>
+          <p>Serviços especializados em retarder para motores diesel — manutenção, usinagem de componentes e recuperação de peças com alta precisão.</p>
+          <div class="servico-card__line"></div>
+        </article>
+        <article class="servico-card" data-animate="fade-up" data-delay="500">
+          <div class="servico-card__number">06</div>
+          <div class="servico-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="18" width="52" height="32" rx="3"/>
+              <path d="M6 28h52"/>
+              <path d="M20 18V12a12 12 0 0124 0v6"/>
+              <path d="M22 38h6M36 38h6M22 46h20"/>
+              <circle cx="32" cy="38" r="3"/>
+            </svg>
+          </div>
+          <h3>Soluções para Fornecedores de Montadoras</h3>
+          <p>Peças e componentes usinados sob medida para empresas fornecedoras de montadoras — atendemos normas técnicas rigorosas da cadeia automotiva.</p>
+          <div class="servico-card__line"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="diferenciais__inner">
+      <div class="diferenciais__header" data-animate="fade-up">
+        <span class="diferenciais__label">Por que nos escolher</span>
+        <h2>Diferenciais que fazem<br /><span class="text-accent">a diferença</span></h2>
+      </div>
+      <div class="diferenciais__grid">
+        <div class="diferencial" data-animate="fade-up" data-delay="0">
+          <div class="diferencial__icon-wrap">
+            <span class="diferencial__icon">⚙️</span>
+          </div>
+          <h3>Precisão Milimétrica</h3>
+          <p>Equipamentos de ponta e controle de qualidade rigoroso em cada etapa da produção.</p>
+        </div>
+        <div class="diferencial" data-animate="fade-up" data-delay="100">
+          <div class="diferencial__icon-wrap">
+            <span class="diferencial__icon">🕐</span>
+          </div>
+          <h3>Prazos Cumpridos</h3>
+          <p>Compromisso com cronogramas. Entrega no prazo combinado, sem surpresas.</p>
+        </div>
+        <div class="diferencial" data-animate="fade-up" data-delay="200">
+          <div class="diferencial__icon-wrap">
+            <span class="diferencial__icon">🤝</span>
+          </div>
+          <h3>Atendimento Dedicado</h3>
+          <p>Contato direto com o Alexandre. Atendimento personalizado do orçamento à entrega.</p>
+        </div>
+        <div class="diferencial" data-animate="fade-up" data-delay="300">
+          <div class="diferencial__icon-wrap">
+            <span class="diferencial__icon">🚛</span>
+          </div>
+          <h3>Logística Integrada</h3>
+          <p>Transporte próprio para entregas rápidas em São Paulo e região.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" data-animate="fade-up">
+    <div class="cta-section__inner">
+      <h2>Tem um projeto em mente?</h2>
+      <p>Entre em contato e receba um orçamento sem compromisso.<br/>Vamos transformar seu projeto em realidade.</p>
+      <a href="#contato" class="btn btn--primary btn--lg">Solicitar Orçamento</a>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="contato__inner">
+      <div class="contato__header" data-animate="fade-up">
+        <span class="contato__label">Fale Conosco</span>
+        <h2>Vamos conversar sobre<br />seu <span class="text-accent">projeto</span></h2>
+      </div>
+      <div class="contato__grid">
+        <div class="contato__info" data-animate="fade-up" data-delay="100">
+          <div class="contato__info-card">
+            <div class="contato__info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contato__info-title">Telefone Fixo</span>
+              <a href="tel:+551129491183" class="contato__info-value">(11) 2949-1183</a>
+            </div>
+          </div>
+          <div class="contato__info-card">
+            <div class="contato__info-icon contato__info-icon--whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.653-1.198A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.16 0-4.16-.68-5.803-1.837l-.405-.282-3.03.78.818-2.994-.31-.423A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contato__info-title">WhatsApp</span>
+              <a href="https://wa.me/5511998972972" target="_blank" rel="noopener" class="contato__info-value">(11) 99897-2972</a>
+              <span class="contato__info-note">Fale com o Alexandre</span>
+            </div>
+          </div>
+          <div class="contato__info-card">
+            <div class="contato__info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contato__info-title">Endereço</span>
+              <span class="contato__info-value">Pc. Mikado, 29</span>
+              <span class="contato__info-note">Jd. Japão — São Paulo, SP — CEP 02132-090</span>
+            </div>
+          </div>
+        </div>
+        <form class="contato__form" data-animate="fade-up" data-delay="200" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Descreva seu projeto ou necessidade..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="public/logo.png" alt="F.Lima Usinagem" class="footer__logo-img" />
+          <p>Precisão em cada peça desde 2012.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#diferenciais">Diferenciais</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 F.Lima Usinagem LTDA — CNPJ 17.390.602/0001-03. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/5511998972972" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.653-1.198A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.16 0-4.16-.68-5.803-1.837l-.405-.282-3.03.78.818-2.994-.31-.423A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
